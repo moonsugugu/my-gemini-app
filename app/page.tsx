@@ -13,7 +13,7 @@ const ALLERGY_INFO = {
   16: "쇠고기", 17: "오징어", 18: "조개류", 19: "잣"
 };
 
-const getFormatDate = (date) => {
+const getFormatDate = (date:any) => {
   const year = date.getFullYear();
   const month = (date.getMonth() + 1).toString().padStart(2, '0');
   const day = date.getDate().toString().padStart(2, '0');
